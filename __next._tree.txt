@@ -2,4 +2,4 @@
 :HL["/obj-expert-kube-site/_next/static/media/a30037bada340db0-s.p.1i0-tkhmnd6is.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 :HL["/obj-expert-kube-site/_next/static/media/e9b43787b0c6aaf8-s.p.3uswbe7t4h314.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 1:[["children",{"s":"__PAGE__","h":160}]]
-0:{"b":"BbeghdX5bEReICYfIxhPv","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"sl0_KpXQVMQ6iPceJ5isD","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
