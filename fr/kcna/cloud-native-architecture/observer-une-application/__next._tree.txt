@@ -1,0 +1,9 @@
+:HL["/obj-expert-kube-site/_next/static/chunks/2oduqy_0dooa4.css","style"]
+:HL["/obj-expert-kube-site/_next/static/media/a30037bada340db0-s.p.1i0-tkhmnd6is.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/obj-expert-kube-site/_next/static/media/e9b43787b0c6aaf8-s.p.3uswbe7t4h314.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+5:[["children",{"s":"__PAGE__","h":160}]]
+4:[["children",{"s":{"n":"lesson","t":"d","k":"observer-une-application","s":["lab","quiz"]},"h":131168,"c":"$Q5"}]]
+3:[["children",{"s":{"n":"domain","t":"d","k":"cloud-native-architecture","s":["documentation","shortcuts"]},"h":393312,"c":"$Q4"}]]
+2:[["children",{"s":{"n":"certification","t":"d","k":"kcna","s":["cluster","search"]},"h":393312,"c":"$Q3"}]]
+1:[["children",{"s":{"n":"lang","t":"d","k":"fr","s":["content","offline"]},"h":393328,"c":"$Q2"}]]
+0:{"b":"-ICUpxgVxEqe44swWfaFL","t":{"t":{"s":"","h":262224,"c":"$Q1"}}}

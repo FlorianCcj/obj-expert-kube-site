@@ -1,0 +1,41 @@
+1:"$Sreact.fragment"
+2:"/obj-expert-kube-site/_next/static/chunks/052_hx9h9o6hn.js"
+3:I[4732,["$2"],"default"]
+4:I[10537,["$2"],"default"]
+d:"/obj-expert-kube-site/_next/static/chunks/3_8otnzplkcd3.js"
+e:"/obj-expert-kube-site/_next/static/chunks/3ur4jf-953vr_.js"
+f:I[72932,["$d","$e"],""]
+10:I[94013,["$d","$e"],"\u0054\u0068\u0065\u006d\u0065\u0054\u006f\u0067\u0067\u006c\u0065"]
+18:"ViewportBoundary"
+19:I[48955,["$2"],"$18"]
+1a:"MetadataBoundary"
+1b:I[48955,["$2"],"$1a"]
+1c:"$Sreact.suspense"
+1d:I[91957,["$2"],"IconMark"]
+:HL["/obj-expert-kube-site/_next/static/chunks/2oduqy_0dooa4.css","style"]
+6:X
+6:C
+7:X
+c:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","div",null,{"className":"flex min-h-dvh flex-col","children":[["$","a",null,{"href":"#content","className":"sr-only bg-primary px-5 py-2 font-semibold text-primary-foreground focus:not-sr-only focus:absolute focus:z-50","children":"Skip to content"}],["$","header",null,{"children":[["$","div",null,{"className":"grid items-center gap-x-8 gap-y-3 p-4 lg:grid-cols-[auto_1fr_auto] lg:px-8","children":[["$","$Lf",null,{"href":"/","className":"font-bold","children":"obj-expert-kube"}],["$","div",null,{"children":["$","nav",null,{"data-slot":"breadcrumb","aria-label":"Breadcrumb","children":["$","ol",null,{"data-slot":"breadcrumb-list","className":"flex flex-wrap gap-x-2 text-muted-foreground","children":[["$","li","/",{"data-slot":"breadcrumb-item","className":"not-first:before:mr-2 not-first:before:content-['/'/'']","children":["$","$Lf",null,{"href":"/","className":"underline","children":"Certifications"}]}]]}]}]}],["$","div",null,{"className":"flex flex-wrap gap-1.5","children":["$undefined","$undefined","$undefined",["$","$L10",null,{"label":"Theme"}]]}]]}],"$undefined"]}],["$","main",null,{"id":"content","tabIndex":-1,"className":"flex-1 outline-none","children":["$undefined",["$","div",null,{"data-testid":"offline-page","children":["$","div",null,{"className":"mx-auto grid max-w-column gap-6 px-4 py-8 lg:px-8 lg:py-14","children":[["$","h1",null,{"className":"text-title font-bold text-balance wrap-anywhere","children":"This page is not kept on your device"}],"$undefined",[["$","p",null,{"children":"You have no network. Only a certification already opened with a network opens without one, in the language shown that day."}],[["$","p","fr",{"lang":"fr","children":["Cette page n'est pas gardée sur ton appareil",". ","Tu n'as pas de réseau. Seule une certification déjà ouverte avec du réseau s'ouvre sans lui, dans la langue affichée ce jour-là."]}]],"$L11","$L12"],"$undefined"]}]}]]}],"$L13"]}],["$L14","$L15"],"$L16"]}],"p":"$@17","v":null,"s":"$7"}}]]
+a:[["children",{"s":"offline","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]]}],"p":"$@b","v":"$6","s":"$7"},"c":"$Qc"}]]
+8:[["children",{"s":"(entry)","h":112,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/obj-expert-kube-site/_next/static/chunks/2oduqy_0dooa4.css","precedence":"next"}]],["$","html",null,{"lang":"en","className":"_7TlecW_variable pKDVOa_variable","suppressHydrationWarning":true,"children":[["$","head",null,{"children":["$","script",null,{"dangerouslySetInnerHTML":{"__html":"try{const t=localStorage.getItem(\"obj-expert-kube:theme\");if(t===\"light\"||t===\"dark\")document.documentElement.dataset.theme=t}catch{}"}}]}],["$","body",null,{"children":["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}],"notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":"$0:t:t:d:r:props:children:1:props:notFound:0:1:props:style","children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":"$0:t:t:d:r:props:children:1:props:notFound:0:1:props:children:props:children:1:props:style","children":404}],["$","div",null,{"style":"$0:t:t:d:r:props:children:1:props:notFound:0:1:props:children:props:children:2:props:style","children":["$","h2",null,{"style":"$0:t:t:d:r:props:children:1:props:notFound:0:1:props:children:props:children:2:props:children:props:style","children":"This page could not be found."}]}]]}]}]],[]]}]}]]}]]}],"p":"$@9","v":null,"s":"$7"},"c":"$Qa"}]]
+0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}],"notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]]}]]}],"p":"$@5","v":"$6","s":"$7"},"c":"$Q8"},"h":{"r":["$","$1","h",{"children":[null,["$","$L19",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L1b",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$1c",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"This page is not kept on your device · obj-expert-kube"}],["$","link","1",{"rel":"manifest","href":"/obj-expert-kube-site/manifest.webmanifest"}],["$","link","2",{"rel":"icon","href":"/obj-expert-kube-site/icon.png?icon.0al3j3xbwf3wf.png","sizes":"192x192","type":"image/png"}],["$","link","3",{"rel":"apple-touch-icon","href":"/obj-expert-kube-site/apple-icon.png?apple-icon.01eqma9ta14xm.png","sizes":"180x180","type":"image/png"}],["$","$L1d","4",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@1e","v":null,"s":"$7"}},"u":"$@1f","b":"-ICUpxgVxEqe44swWfaFL"}
+20:I[29899,["$d","$e"],"\u0052\u0065\u0074\u0072\u0079\u0042\u0075\u0074\u0074\u006f\u006e"]
+21:"KeptCertifications"
+22:I[10842,["$d","$e"],"$21"]
+23:I[48955,["$2"],"OutletBoundary"]
+11:["$","div",null,{"className":"flex flex-wrap gap-3","children":[["$","$L20","en",{"language":"en","label":"Try again","isMain":true}],["$","$L20","fr",{"language":"fr","label":"Réessayer","isMain":false}]]}]
+12:["$","$L22",null,{"certifications":[{"set":"en/kcna","language":"en","href":"/en/kcna/","label":"KCNA, in English"},{"set":"fr/kcna","language":"fr","href":"/fr/kcna/","label":"KCNA, en français"}],"lead":[["$","p","en",{"lang":"en","children":"What you can open now:"}],["$","p","fr",{"lang":"fr","children":"Ce que tu peux ouvrir maintenant :"}]]}]
+13:["$","footer",null,{"className":"border-t px-4 py-6 text-sm text-muted-foreground lg:px-8","children":["$","div",null,{"className":"flex flex-wrap justify-between gap-x-8 gap-y-1","children":[["$","p",null,{"children":"obj-expert-kube is independent of the CNCF and the Linux Foundation."}],["$","p",null,{"children":"Version 0.2.2"}]]}]}]
+14:["$","script","script-0",{"src":"/obj-expert-kube-site/_next/static/chunks/3_8otnzplkcd3.js","async":true}]
+15:["$","script","script-1",{"src":"/obj-expert-kube-site/_next/static/chunks/3ur4jf-953vr_.js","async":true}]
+16:["$","$L23",null,{"children":["$","$1c",null,{"name":"Next.MetadataOutlet","children":"$@24"}]}]
+7:300
+24:null
+1f:true
+7:C
+b:"$undefined"
+9:"$undefined"
+5:"$undefined"
+1e:"$undefined"
+17:"$undefined"
