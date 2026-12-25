@@ -1,0 +1,10 @@
+:HL["/obj-expert-kube-site/_next/static/chunks/20sjf3bh_45hv.css","style"]
+:HL["/obj-expert-kube-site/_next/static/media/a30037bada340db0-s.p.1i0-tkhmnd6is.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/obj-expert-kube-site/_next/static/media/e9b43787b0c6aaf8-s.p.3uswbe7t4h314.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+6:[["children",{"s":"__PAGE__","h":160}]]
+5:[["children",{"s":{"n":"quiz","t":"d","k":"ckad-strategies","s":[]},"h":131168,"c":"$Q6"}]]
+4:[["children",{"s":"quiz","h":262240,"c":"$Q5"}]]
+3:[["children",{"s":{"n":"domain","t":"d","k":"application-deployment","s":["documentation","shortcuts"]},"h":393312,"c":"$Q4"}]]
+2:[["children",{"s":{"n":"certification","t":"d","k":"ckad","s":["cluster","progress","search"]},"h":393312,"c":"$Q3"}]]
+1:[["children",{"s":{"n":"lang","t":"d","k":"en","s":["content","offline"]},"h":393328,"c":"$Q2"}]]
+0:{"b":"8AWG5zd3xcbRddbMAlPvu","t":{"t":{"s":"","h":262224,"c":"$Q1"}}}
